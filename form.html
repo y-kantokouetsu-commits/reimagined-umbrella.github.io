@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>参加申し込みフォーム｜第64回関東甲越地区肢体不自由教育研究協議会【神奈川大会】</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --sky-50: #f0f9ff;
+      --sky-100: #e0f2fe;
+      --sky-200: #bae6fd;
+      --sky-300: #7dd3fc;
+      --sky-500: #0ea5e9;
+      --sky-600: #0284c7;
+      --sky-700: #0369a1;
+      --sky-800: #075985;
+      --sky-900: #0c4a6e;
+      --amber-100: #fef3c7;
+      --amber-400: #fbbf24;
+      --amber-500: #f59e0b;
+      --white: #ffffff;
+      --text-main: #0f2942;
+      --text-sub: #335577;
+      --danger: #dc2626;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "BIZ UDPGothic", "Noto Sans JP", sans-serif;
+      background-color: var(--sky-50);
+      color: var(--text-main);
+      line-height: 1.75;
+      padding: 24px 16px 48px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--white);
+      border: 1.5px solid var(--sky-200);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 10px 30px rgba(2, 132, 199, 0.08);
+    }
+
+    .badge-top {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--sky-500), var(--sky-600));
+      color: var(--white);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.25rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 0.6rem;
+    }
+
+    h1 {
+      font-size: 1.45rem;
+      font-weight: 900;
+      color: var(--sky-900);
+      margin-bottom: 0.4rem;
+    }
+
+    .lead {
+      font-size: 0.92rem;
+      color: var(--text-sub);
+      margin-bottom: 1.6rem;
+      padding-bottom: 1rem;
+      border-bottom: 2px solid var(--sky-100);
+    }
+
+    .form-group {
+      margin-bottom: 1.4rem;
+    }
+
+    label.group-label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--sky-900);
+      margin-bottom: 0.45rem;
+    }
+
+    .req, .opt {
+      display: inline-block;
+      margin-left: 0.45rem;
+      padding: 0.1rem 0.5rem;
+      font-size: 0.74rem;
+      font-weight: 700;
+      border-radius: 5px;
+      vertical-align: middle;
+    }
+
+    .req {
+      background: #fee2e2;
+      color: var(--danger);
+    }
+
+    .opt {
+      background: var(--sky-100);
+      color: var(--sky-800);
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 0.68rem 0.85rem;
+      font-family: inherit;
+      font-size: 0.98rem;
+      color: var(--text-main);
+      background: var(--white);
+      border: 1.5px solid var(--sky-200);
+      border-radius: 10px;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--sky-500);
+      box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.18);
+    }
+
+    .radio-grid {
+      display: grid;
+      gap: 0.6rem;
+    }
+
+    .radio-grid.two-col {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .radio-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      padding: 0.75rem 0.9rem;
+      background: var(--sky-50);
+      border: 1.5px solid var(--sky-200);
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .radio-card:hover {
+      border-color: var(--sky-500);
+      background: var(--white);
+    }
+
+    .radio-card input[type="radio"] {
+      margin-top: 0.3rem;
+      width: 17px;
+      height: 17px;
+      accent-color: var(--sky-600);
+      flex-shrink: 0;
+    }
+
+    .rc-title {
+      display: block;
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: var(--sky-900);
+    }
+
+    .rc-desc {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--text-sub);
+    }
+
+    textarea {
+      min-height: 96px;
+      resize: vertical;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 0.95rem;
+      margin-top: 0.5rem;
+      font-family: inherit;
+      font-size: 1.02rem;
+      font-weight: 900;
+      color: #451a03;
+      background: linear-gradient(135deg, var(--amber-400), var(--amber-500));
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: 0 6px 16px rgba(245, 158, 11, 0.28);
+      transition: transform 0.15s ease;
+    }
+
+    .submit-btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .complete-box {
+      display: none;
+      padding: 1.6rem;
+      background: var(--sky-50);
+      border: 2px solid var(--sky-400);
+      border-radius: 14px;
+      text-align: center;
+    }
+
+    .complete-box h2 {
+      font-size: 1.25rem;
+      color: var(--sky-900);
+      margin-bottom: 0.4rem;
+    }
+
+    .summary-box {
+      margin-top: 1rem;
+      padding: 1rem;
+      background: var(--white);
+      border: 1px solid var(--sky-200);
+      border-radius: 10px;
+      text-align: left;
+      font-size: 0.92rem;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 1.4rem;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--sky-700);
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 560px) {
+      .container {
+        padding: 22px 16px;
+      }
+      .radio-grid.two-col {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <span class="badge-top">令和9年度 第64回関東甲越地区肢体不自由教育研究協議会【神奈川大会】</span>
+    <h1>参加申し込みフォーム</h1>
+    <p class="lead">令和9年（2027年）7月30日（金）開催の神奈川大会参加申込みフォームです。必要事項をご入力のうえ送信してください。</p>
+
+    <form id="entryForm">
+      <div class="form-group">
+        <label class="group-label" for="pref">都道府県<span class="req">必須</span></label>
+        <select id="pref" name="pref" required>
+          <option value="">選択してください</option>
+          <option value="東京都">東京都</option>
+          <option value="神奈川県">神奈川県</option>
+          <option value="埼玉県">埼玉県</option>
+          <option value="千葉県">千葉県</option>
+          <option value="群馬県">群馬県</option>
+          <option value="栃木県">栃木県</option>
+          <option value="茨城県">茨城県</option>
+          <option value="山梨県">山梨県</option>
+          <option value="新潟県">新潟県</option>
+          <option value="その他">その他</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label class="group-label" for="org">所属校・所属機関名<span class="req">必須</span></label>
+        <input type="text" id="org" name="org" placeholder="例：横浜市立若葉台特別支援学校" required />
+      </div>
+
+      <div class="form-group">
+        <label class="group-label" for="name">お名前<span class="req">必須</span></label>
+        <input type="text" id="name" name="name" placeholder="例：神奈川 太郎" required />
+      </div>
+
+      <div class="form-group">
+        <label class="group-label" for="kana">フリガナ<span class="opt">任意</span></label>
+        <input type="text" id="kana" name="kana" placeholder="例：カナガワ タロウ" />
+      </div>
+
+      <div class="form-group">
+        <label class="group-label" for="email">メールアドレス<span class="req">必須</span></label>
+        <input type="email" id="email" name="email" placeholder="example@edu.jp" required />
+      </div>
+
+      <div class="form-group">
+        <label class="group-label" for="tel">連絡先電話番号<span class="opt">任意</span></label>
+        <input type="tel" id="tel" name="tel" placeholder="例：045-000-0000" />
+      </div>
+
+      <div class="form-group">
+        <label class="group-label">参加する分科会（15:20～17:00）<span class="req">必須</span></label>
+        <div class="radio-grid">
+          <label class="radio-card">
+            <input type="radio" name="session" value="第1分科会：授業改善" required />
+            <div>
+              <span class="rc-title">第1分科会：授業改善</span>
+              <span class="rc-desc">主体的・対話的で深い学びの実現（提案：東京 ／ 助言担当：埼玉）</span>
+            </div>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="session" value="第2分科会：学習指導Ⅰ（準ずる教育課程）" />
+            <div>
+              <span class="rc-title">第2分科会：学習指導Ⅰ（準ずる教育課程）</span>
+              <span class="rc-desc">教科等の相互の関連と学びの地図（提案：神奈川 ／ 助言担当：群馬）</span>
+            </div>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="session" value="第3分科会：学習指導Ⅱ（知的代替の教育課程）" />
+            <div>
+              <span class="rc-title">第3分科会：学習指導Ⅱ（知的代替の教育課程）</span>
+              <span class="rc-desc">どのように学び、何が身に付いたか（提案：埼玉 ／ 助言担当：千葉）</span>
+            </div>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="session" value="第4分科会：学習指導Ⅲ（自立活動主の教育課程）" />
+            <div>
+              <span class="rc-title">第4分科会：学習指導Ⅲ（自立活動主の教育課程）</span>
+              <span class="rc-desc">実態把握と目標、内容設定の関連（提案：東京 ／ 助言担当：神奈川）</span>
+            </div>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="session" value="第5分科会：自立活動" />
+            <div>
+              <span class="rc-title">第5分科会：自立活動</span>
+              <span class="rc-desc">発達をどのように支援するか（提案：千葉 ／ 助言担当：山梨）</span>
+            </div>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="session" value="第6分科会：健康教育" />
+            <div>
+              <span class="rc-title">第6分科会：健康教育</span>
+              <span class="rc-desc">生涯にわたる健康で安全な生活（提案：東京 ／ 助言担当：栃木）</span>
+            </div>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="session" value="第7分科会：情報教育・支援機器の活用" />
+            <div>
+              <span class="rc-title">第7分科会：情報教育・支援機器の活用</span>
+              <span class="rc-desc">支援機器・ICT等を活用した授業（提案：神奈川 ／ 助言担当：埼玉）</span>
+            </div>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="session" value="第8分科会：生活指導・寄宿舎教育" />
+            <div>
+              <span class="rc-title">第8分科会：生活指導・寄宿舎教育</span>
+              <span class="rc-desc">自立と社会参加に向けた指導の充実（提案：群馬 ／ 助言担当：栃木）</span>
+            </div>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="session" value="第9分科会：キャリア教育及び進路指導" />
+            <div>
+              <span class="rc-title">第9分科会：キャリア教育及び進路指導</span>
+              <span class="rc-desc">一人一人の発達をつなぐ視点（提案：東京 ／ 助言担当：茨城）</span>
+            </div>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="session" value="第10分科会：地域との連携" />
+            <div>
+              <span class="rc-title">第10分科会：地域との連携</span>
+              <span class="rc-desc">コミュニティスクール・インクルーシブ教育の推進（提案：千葉 ／ 助言担当：新潟）</span>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="group-label">お弁当（12:20～13:20 昼食）<span class="req">必須</span></label>
+        <div class="radio-grid two-col">
+          <label class="radio-card">
+            <input type="radio" name="bento" value="必要" required />
+            <div>
+              <span class="rc-title">必要</span>
+              <span class="rc-desc">大会斡旋のお弁当を希望します</span>
+            </div>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="bento" value="不要" />
+            <div>
+              <span class="rc-title">不要</span>
+              <span class="rc-desc">各自で用意・外食します</span>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="group-label" for="support">会場での合理的配慮・連絡事項<span class="opt">任意</span></label>
+        <textarea id="support" name="support" placeholder="車椅子利用、介助者の同伴、手話通訳等の配慮希望や連絡事項があればご記入ください"></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">この内容で申し込む</button>
+    </form>
+
+    <div id="completeBox" class="complete-box">
+      <h2>お申し込みを受け付けました</h2>
+      <p>ご入力ありがとうございました。以下の内容で受け付けました。</p>
+      <div id="summaryBox" class="summary-box"></div>
+    </div>
+
+    <a href="index.html" target="_top" class="back-link">← 大会案内トップページ（index.html）へ戻る</a>
+  </div>
+
+  <script>
+    document.getElementById("entryForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const pref = document.getElementById("pref").value;
+      const org = document.getElementById("org").value;
+      const name = document.getElementById("name").value;
+      const session = document.querySelector('input[name="session"]:checked').value;
+      const bento = document.querySelector('input[name="bento"]:checked').value;
+
+      document.getElementById("summaryBox").innerHTML =
+        "<strong>都道府県・所属：</strong>" + esc(pref) + " ／ " + esc(org) + "<br>" +
+        "<strong>お名前：</strong>" + esc(name) + "<br>" +
+        "<strong>参加分科会：</strong>" + esc(session) + "<br>" +
+        "<strong>お弁当：</strong>" + esc(bento);
+
+      this.style.display = "none";
+      document.getElementById("completeBox").style.display = "block";
+    });
+
+    function esc(s) {
+      return s.replace(/[&<>"']/g, function (m) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m];
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,2869 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="令和9年度 第64回関東甲越地区肢体不自由教育研究協議会 神奈川大会の公式案内サイトです。" />
+  <title>令和9年度 第64回関東甲越地区肢体不自由教育研究協議会【神奈川大会】</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --sky-50: #f0f9ff;
+      --sky-100: #e0f2fe;
+      --sky-200: #bae6fd;
+      --sky-300: #7dd3fc;
+      --sky-400: #38bdf8;
+      --sky-500: #0ea5e9;
+      --sky-600: #0284c7;
+      --sky-700: #0369a1;
+      --sky-800: #075985;
+      --sky-900: #0c4a6e;
+      --amber-100: #fef3c7;
+      --amber-300: #fcd34d;
+      --amber-400: #fbbf24;
+      --amber-500: #f59e0b;
+      --amber-600: #d97706;
+      --white: #ffffff;
+      --text-main: #0f2942;
+      --text-sub: #335577;
+      --border-light: rgba(14, 165, 233, 0.22);
+      --shadow-soft: 0 10px 30px rgba(2, 132, 199, 0.10);
+      --shadow-card: 0 6px 20px rgba(3, 105, 161, 0.08);
+      --font-scale: 1;
+    }
+
+    html[data-font-size="large"] { --font-scale: 1.12; }
+    html[data-font-size="xlarge"] { --font-scale: 1.24; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 105px;
+      font-size: calc(16px * var(--font-scale));
+    }
+
+    body {
+      font-family: "BIZ UDPGothic", "Noto Sans JP", sans-serif;
+      color: var(--text-main);
+      background-color: var(--sky-50);
+      line-height: 1.8;
+      overflow-x: hidden;
+      overflow-wrap: anywhere;
+      position: relative;
+    }
+
+    a {
+      color: var(--sky-700);
+      text-underline-offset: 0.2em;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    [tabindex]:focus-visible {
+      outline: 3px solid var(--amber-400);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 12px;
+      top: -80px;
+      z-index: 1100;
+      background: var(--white);
+      color: var(--sky-900);
+      font-weight: 700;
+      padding: 0.75rem 1rem;
+      border-radius: 10px;
+      border: 2px solid var(--sky-600);
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      top: 12px;
+    }
+
+    /* Fixed subtle background across entire page (same-folder image) */
+    #page-fixed-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background-image:
+        linear-gradient(180deg, rgba(240, 249, 255, 0.87) 0%, rgba(224, 242, 254, 0.85) 50%, rgba(240, 249, 255, 0.91) 100%),
+        url("./minatomirai-panorama.jpg");
+      background-size: cover;
+      background-position: center center;
+      background-attachment: fixed;
+      transition: opacity 0.4s ease;
+    }
+
+    body.no-bg-photos #page-fixed-bg,
+    body.high-contrast #page-fixed-bg {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Accessibility Bar */
+    .a11y-bar {
+      background: linear-gradient(90deg, var(--sky-800), var(--sky-700));
+      color: var(--white);
+      font-size: 0.82rem;
+      padding: 0.45rem 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(7, 89, 133, 0.18);
+    }
+
+    .a11y-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .a11y-label {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    .a11y-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .a11y-group {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.14);
+      border-radius: 999px;
+      padding: 0.15rem;
+      gap: 0.15rem;
+    }
+
+    .a11y-group-title {
+      padding: 0 0.55rem;
+      font-size: 0.78rem;
+      opacity: 0.92;
+    }
+
+    .a11y-btn {
+      background: transparent;
+      border: none;
+      color: var(--white);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .a11y-btn:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .a11y-btn.active {
+      background: var(--white);
+      color: var(--sky-800);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Navigation Header */
+    .site-header {
+      background: rgba(255, 255, 255, 0.93);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-light);
+      position: sticky;
+      top: 38px;
+      z-index: 950;
+    }
+
+    .nav-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0.65rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .brand-title {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      text-decoration: none;
+      color: var(--sky-900);
+    }
+
+    .brand-badge {
+      background: linear-gradient(135deg, var(--sky-500), var(--sky-600));
+      color: var(--white);
+      font-weight: 900;
+      font-size: 0.82rem;
+      padding: 0.35rem 0.72rem;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(14, 165, 233, 0.28);
+      white-space: nowrap;
+    }
+
+    .brand-text {
+      font-weight: 700;
+      font-size: 0.92rem;
+      line-height: 1.3;
+    }
+
+    .brand-text small {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--sky-600);
+      font-weight: 700;
+    }
+
+    .menu-toggle {
+      display: none;
+      margin-left: auto;
+      padding: 0.45rem 0.8rem;
+      border: 1.5px solid var(--sky-300);
+      border-radius: 10px;
+      background: var(--white);
+      color: var(--sky-900);
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--sky-900);
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 0.4rem 0.58rem;
+      border-radius: 8px;
+      transition: all 0.2s ease;
+      display: block;
+    }
+
+    .nav-links a:hover {
+      background: var(--sky-100);
+      color: var(--sky-700);
+    }
+
+    /* Hero Section with 3-Photo Slideshow (same-folder images) */
+    .hero {
+      position: relative;
+      min-height: 590px;
+      display: flex;
+      align-items: center;
+      padding: 3.2rem 1rem 3.8rem;
+      overflow: hidden;
+      border-bottom: 4px solid var(--sky-400);
+    }
+
+    .hero-slides {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .hero-slide {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      transform: scale(1.03);
+      transition: opacity 1.3s ease-in-out, transform 8s ease-out;
+    }
+
+    .hero-slide.active {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .hero-slide[data-slide="0"] { background-image: url("./minatomirai-ferris-wheel.jpg"); }
+    .hero-slide[data-slide="1"] { background-image: url("./minatomirai-panorama.jpg"); }
+    .hero-slide[data-slide="2"] { background-image: url("./yokohama-port.jpg"); }
+
+    body.no-bg-photos .hero-slides,
+    body.high-contrast .hero-slides {
+      display: none;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(
+        125deg,
+        rgba(240, 249, 255, 0.88) 0%,
+        rgba(224, 242, 254, 0.78) 48%,
+        rgba(186, 230, 253, 0.64) 100%
+      );
+    }
+
+    body.no-bg-photos .hero-overlay {
+      background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 50%, #7dd3fc 100%);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 1160px;
+      margin: 0 auto;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1.5px solid rgba(255, 255, 255, 0.95);
+      border-radius: 24px;
+      padding: 2.1rem 2.3rem;
+      box-shadow: 0 18px 45px rgba(3, 105, 161, 0.16);
+    }
+
+    .hero-pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.95rem;
+    }
+
+    .pill-blue {
+      background: linear-gradient(135deg, var(--sky-500), var(--sky-600));
+      color: var(--white);
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 0.3rem 0.9rem;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+      display: inline-block;
+    }
+
+    .pill-amber {
+      background: var(--amber-100);
+      color: #92400e;
+      border: 1px solid var(--amber-300);
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      display: inline-block;
+    }
+
+    .hero-subtitle {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--sky-700);
+      margin-bottom: 0.3rem;
+    }
+
+    .hero-title {
+      font-size: clamp(1.5rem, 2.7vw, 2.2rem);
+      font-weight: 900;
+      color: var(--sky-900);
+      line-height: 1.35;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-title span {
+      display: inline-block;
+      background: linear-gradient(transparent 62%, #bae6fd 62%);
+      padding: 0 0.15rem;
+    }
+
+    .theme-box {
+      background: linear-gradient(135deg, rgba(240, 249, 255, 0.95), rgba(224, 242, 254, 0.95));
+      border-left: 5px solid var(--sky-500);
+      border-radius: 14px;
+      padding: 1.1rem 1.3rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .theme-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--sky-600);
+      letter-spacing: 0.08em;
+      margin-bottom: 0.2rem;
+    }
+
+    .theme-main {
+      font-size: 1.18rem;
+      font-weight: 900;
+      color: var(--sky-900);
+      margin-bottom: 0.3rem;
+    }
+
+    .theme-sub {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-sub);
+    }
+
+    .hero-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.8rem;
+    }
+
+    .hero-meta-item {
+      background: var(--white);
+      border: 1px solid var(--sky-200);
+      border-radius: 12px;
+      padding: 0.78rem 0.95rem;
+    }
+
+    .hero-meta-item dt {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--sky-600);
+      margin-bottom: 0.15rem;
+    }
+
+    .hero-meta-item dd {
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--sky-900);
+    }
+
+    /* Hero Right Column */
+    .hero-side {
+      display: flex;
+      flex-direction: column;
+      gap: 1.05rem;
+    }
+
+    .countdown-card {
+      background: rgba(255, 255, 255, 0.90);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1.5px solid rgba(255, 255, 255, 0.95);
+      border-radius: 22px;
+      padding: 1.55rem;
+      text-align: center;
+      box-shadow: 0 15px 38px rgba(3, 105, 161, 0.15);
+    }
+
+    .countdown-heading {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--sky-700);
+      margin-bottom: 0.2rem;
+    }
+
+    .countdown-date {
+      font-size: 1.15rem;
+      font-weight: 900;
+      color: var(--sky-900);
+      margin-bottom: 0.95rem;
+    }
+
+    .countdown-boxes {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.65rem;
+      margin-bottom: 1rem;
+    }
+
+    .cd-unit {
+      background: linear-gradient(180deg, var(--sky-500), var(--sky-600));
+      color: var(--white);
+      border-radius: 14px;
+      padding: 0.72rem 0.4rem;
+      box-shadow: 0 6px 14px rgba(2, 132, 199, 0.22);
+    }
+
+    .cd-num {
+      display: block;
+      font-size: 1.62rem;
+      font-weight: 900;
+      line-height: 1.15;
+    }
+
+    .cd-txt {
+      font-size: 0.75rem;
+      font-weight: 700;
+      opacity: 0.95;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      background: linear-gradient(135deg, var(--amber-400), var(--amber-500));
+      color: #451a03;
+      font-weight: 900;
+      font-size: 0.94rem;
+      text-decoration: none;
+      padding: 0.78rem 1.2rem;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(245, 158, 11, 0.30);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(245, 158, 11, 0.40);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      background: var(--white);
+      color: var(--sky-700);
+      border: 1.5px solid var(--sky-300);
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      padding: 0.66rem 1.1rem;
+      border-radius: 12px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background: var(--sky-50);
+      border-color: var(--sky-500);
+    }
+
+    /* Slide Switcher Bar */
+    .slide-switcher {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.95);
+      border-radius: 16px;
+      padding: 0.68rem 0.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .slide-switcher-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--sky-800);
+      white-space: nowrap;
+    }
+
+    .slide-btns {
+      display: flex;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    .slide-btn {
+      background: var(--sky-100);
+      color: var(--sky-800);
+      border: 1px solid var(--sky-200);
+      border-radius: 999px;
+      padding: 0.26rem 0.66rem;
+      font-family: inherit;
+      font-size: 0.75rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .slide-btn.active {
+      background: var(--sky-600);
+      color: var(--white);
+      border-color: var(--sky-600);
+    }
+
+    /* Main Container & Sections */
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 3rem 1rem;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .section-tag {
+      display: inline-block;
+      background: var(--sky-100);
+      color: var(--sky-700);
+      border: 1px solid var(--sky-300);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.24rem 0.9rem;
+      border-radius: 999px;
+      margin-bottom: 0.45rem;
+      letter-spacing: 0.06em;
+    }
+
+    .section-title {
+      font-size: clamp(1.42rem, 2.4vw, 1.88rem);
+      font-weight: 900;
+      color: var(--sky-900);
+    }
+
+    .section-desc {
+      color: var(--text-sub);
+      font-size: 0.95rem;
+      margin-top: 0.4rem;
+    }
+
+    /* Glass Card Surface */
+    .glass-panel {
+      background: rgba(255, 255, 255, 0.93);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(186, 230, 253, 0.85);
+      border-radius: 20px;
+      padding: 1.8rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .sub-heading {
+      font-size: 1.08rem;
+      font-weight: 900;
+      color: var(--sky-900);
+      margin-bottom: 0.65rem;
+    }
+
+    .note-banner {
+      margin-top: 1.1rem;
+      padding: 0.9rem 1.1rem;
+      border-left: 5px solid var(--amber-500);
+      background: #fffbeb;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      color: #78350f;
+    }
+
+    .status-badge {
+      display: inline-block;
+      background: var(--amber-100);
+      color: #92400e;
+      border: 1px solid var(--amber-300);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.14rem 0.55rem;
+      border-radius: 6px;
+      vertical-align: middle;
+    }
+
+    .status-badge.ready {
+      background: var(--sky-100);
+      color: var(--sky-800);
+      border-color: var(--sky-300);
+    }
+
+    /* News List */
+    .news-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .news-item {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.75rem;
+      padding: 0.85rem 1.05rem;
+      background: var(--sky-50);
+      border: 1px solid var(--sky-200);
+      border-radius: 12px;
+    }
+
+    .news-date {
+      font-weight: 900;
+      font-size: 0.86rem;
+      color: var(--sky-700);
+      background: var(--white);
+      border: 1px solid var(--sky-200);
+      padding: 0.15rem 0.65rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .news-text {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--text-main);
+    }
+
+    /* Overview Grid */
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.35rem;
+    }
+
+    .info-card h3 {
+      font-size: 1.08rem;
+      font-weight: 900;
+      color: var(--sky-800);
+      border-bottom: 2px solid var(--sky-200);
+      padding-bottom: 0.55rem;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .info-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .info-list li {
+      display: flex;
+      flex-direction: column;
+      background: var(--sky-50);
+      border-radius: 10px;
+      padding: 0.65rem 0.9rem;
+      border: 1px solid var(--sky-100);
+    }
+
+    .info-list .role-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--sky-600);
+    }
+
+    .info-list .role-val {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    /* Schedule & Lectures */
+    .lecture-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.35rem;
+      margin-bottom: 1.8rem;
+    }
+
+    .lecture-card {
+      background: linear-gradient(145deg, #ffffff, #f0f9ff);
+      border: 1.5px solid var(--sky-300);
+      border-radius: 20px;
+      padding: 1.65rem;
+      box-shadow: var(--shadow-card);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .lecture-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, var(--sky-400), var(--sky-600));
+    }
+
+    .lecture-card.keynote::before {
+      background: linear-gradient(90deg, var(--amber-400), var(--amber-500));
+    }
+
+    .lecture-badge {
+      display: inline-block;
+      background: var(--sky-600);
+      color: var(--white);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.25rem 0.8rem;
+      border-radius: 999px;
+      margin-bottom: 0.65rem;
+    }
+
+    .lecture-card.keynote .lecture-badge {
+      background: var(--amber-500);
+      color: #451a03;
+    }
+
+    .lecture-org {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--sky-700);
+      margin-bottom: 0.25rem;
+    }
+
+    .lecture-speaker {
+      font-size: 1.32rem;
+      font-weight: 900;
+      color: var(--sky-900);
+      margin-bottom: 0.5rem;
+    }
+
+    .lecture-note {
+      font-size: 0.88rem;
+      color: var(--text-sub);
+      background: var(--white);
+      padding: 0.55rem 0.85rem;
+      border-radius: 8px;
+      border: 1px dashed var(--sky-300);
+    }
+
+    /* Timeline Table */
+    .timeline-wrap {
+      overflow-x: auto;
+    }
+
+    .timeline-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 620px;
+    }
+
+    .timeline-table th,
+    .timeline-table td {
+      padding: 0.9rem 1.05rem;
+      border-bottom: 1px solid var(--sky-100);
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .timeline-table th {
+      background: var(--sky-600);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .timeline-table th:first-child { border-top-left-radius: 12px; }
+    .timeline-table th:last-child { border-top-right-radius: 12px; }
+
+    .timeline-table tr:nth-child(even) td {
+      background: rgba(240, 249, 255, 0.75);
+    }
+
+    .time-badge {
+      display: inline-block;
+      background: var(--sky-100);
+      color: var(--sky-800);
+      font-weight: 900;
+      padding: 0.24rem 0.7rem;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      white-space: nowrap;
+    }
+
+    .bullet-list {
+      padding-left: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      font-size: 0.94rem;
+    }
+
+    /* Visual Panorama Banner between Sections (same-folder image) */
+    .visual-band {
+      position: relative;
+      height: 210px;
+      background-image:
+        linear-gradient(90deg, rgba(3, 105, 161, 0.76) 0%, rgba(14, 165, 233, 0.56) 55%, rgba(240, 249, 255, 0.35) 100%),
+        url("./yokohama-port.jpg");
+      background-size: cover;
+      background-position: center 45%;
+      display: flex;
+      align-items: center;
+      border-top: 2px solid var(--sky-300);
+      border-bottom: 2px solid var(--sky-300);
+    }
+
+    body.no-bg-photos .visual-band,
+    body.high-contrast .visual-band {
+      background-image: none;
+      background-color: var(--sky-700);
+      height: auto;
+      padding: 2rem 0;
+    }
+
+    .visual-band-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 1rem;
+      width: 100%;
+      color: var(--white);
+    }
+
+    .visual-band-inner h3 {
+      font-size: clamp(1.2rem, 2.2vw, 1.65rem);
+      font-weight: 900;
+      text-shadow: 0 2px 10px rgba(7, 89, 133, 0.45);
+      margin-bottom: 0.35rem;
+    }
+
+    .visual-band-inner p {
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-shadow: 0 1px 6px rgba(7, 89, 133, 0.45);
+    }
+
+    /* Subcommittees (10 Sections) */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid var(--sky-200);
+      border-radius: 16px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.5rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .pref-filters {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .pref-btn {
+      background: var(--sky-50);
+      color: var(--sky-800);
+      border: 1px solid var(--sky-200);
+      border-radius: 999px;
+      padding: 0.32rem 0.78rem;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .pref-btn:hover {
+      background: var(--sky-100);
+    }
+
+    .pref-btn.active {
+      background: var(--sky-600);
+      color: var(--white);
+      border-color: var(--sky-600);
+    }
+
+    .view-toggle {
+      display: inline-flex;
+      background: var(--sky-100);
+      border-radius: 10px;
+      padding: 0.2rem;
+      gap: 0.2rem;
+    }
+
+    .view-btn {
+      border: none;
+      background: transparent;
+      color: var(--sky-800);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.35rem 0.8rem;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .view-btn.active {
+      background: var(--white);
+      color: var(--sky-700);
+      box-shadow: 0 2px 6px rgba(2, 132, 199, 0.14);
+    }
+
+    .bunkakai-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.15rem;
+    }
+
+    .bunkakai-card {
+      background: rgba(255, 255, 255, 0.95);
+      border: 1.5px solid var(--sky-200);
+      border-radius: 16px;
+      padding: 1.35rem;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .bunkakai-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--sky-400);
+    }
+
+    .bunkakai-card.recruit {
+      border-color: var(--amber-400);
+      background: linear-gradient(180deg, #ffffff, #fffbeb);
+    }
+
+    .bk-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .bk-num {
+      background: var(--sky-600);
+      color: var(--white);
+      font-weight: 900;
+      font-size: 0.8rem;
+      padding: 0.22rem 0.72rem;
+      border-radius: 8px;
+    }
+
+    .bk-prefs {
+      display: flex;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+
+    .tag-teian {
+      background: #e0f2fe;
+      color: #0369a1;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+    }
+
+    .tag-tanto {
+      background: var(--amber-100);
+      color: #92400e;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+    }
+
+    .bk-title {
+      font-size: 1.12rem;
+      font-weight: 900;
+      color: var(--sky-900);
+      margin-bottom: 0.25rem;
+    }
+
+    .bk-theme {
+      font-size: 0.9rem;
+      color: var(--text-sub);
+      font-weight: 700;
+    }
+
+    .bk-recruit-note {
+      margin-top: 0.7rem;
+      background: var(--amber-100);
+      color: #92400e;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.45rem 0.75rem;
+      border-radius: 8px;
+      border: 1px solid var(--amber-300);
+    }
+
+    /* Advisors Box */
+    .advisors-panel {
+      margin-top: 1.8rem;
+      background: rgba(255, 255, 255, 0.94);
+      border: 1.5px solid var(--sky-300);
+      border-radius: 20px;
+      padding: 1.65rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .advisors-panel h3 {
+      font-size: 1.12rem;
+      font-weight: 900;
+      color: var(--sky-900);
+      margin-bottom: 0.4rem;
+    }
+
+    .advisors-sub {
+      font-size: 0.88rem;
+      color: var(--text-sub);
+      margin-bottom: 1.1rem;
+    }
+
+    .advisor-chips {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
+      gap: 0.75rem;
+    }
+
+    .advisor-chip {
+      background: var(--sky-50);
+      border: 1px solid var(--sky-200);
+      border-radius: 12px;
+      padding: 0.75rem 0.95rem;
+    }
+
+    .advisor-affil {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--sky-600);
+    }
+
+    .advisor-name {
+      font-size: 0.98rem;
+      font-weight: 900;
+      color: var(--sky-900);
+    }
+
+    /* Poster & Downloads Grid */
+    .two-col-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.4rem;
+    }
+
+    .pref-badges-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.6rem;
+      margin-top: 0.8rem;
+    }
+
+    .pref-quota-box {
+      background: var(--sky-50);
+      border: 1px solid var(--sky-200);
+      border-radius: 10px;
+      padding: 0.65rem 0.75rem;
+      text-align: center;
+    }
+
+    .pref-quota-box strong {
+      display: block;
+      font-size: 0.95rem;
+      color: var(--sky-900);
+    }
+
+    .pref-quota-box span {
+      font-size: 0.78rem;
+      color: var(--sky-600);
+      font-weight: 700;
+    }
+
+    .doc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      margin-top: 0.6rem;
+    }
+
+    .doc-list li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      background: var(--sky-50);
+      border: 1px solid var(--sky-200);
+      border-radius: 10px;
+      padding: 0.7rem 0.95rem;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    /* Application Form Embed */
+    .app-meta-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      margin-bottom: 1.3rem;
+    }
+
+    .app-meta-box {
+      background: var(--sky-50);
+      border: 1px solid var(--sky-200);
+      border-radius: 14px;
+      padding: 1rem 1.2rem;
+    }
+
+    .app-meta-box dt {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--sky-700);
+    }
+
+    .app-meta-box dd {
+      font-size: 1.05rem;
+      font-weight: 900;
+      color: var(--sky-900);
+      margin-top: 0.15rem;
+    }
+
+    .form-embed-wrap {
+      margin: 1.1rem 0;
+      border: 1.5px solid var(--sky-300);
+      border-radius: 16px;
+      overflow: hidden;
+      background: #fbfdfe;
+      box-shadow: var(--shadow-card);
+    }
+
+    .form-embed-frame {
+      display: block;
+      width: 100%;
+      height: 1100px;
+      border: 0;
+      background: var(--white);
+    }
+
+    .form-fallback {
+      margin-top: 0.8rem;
+      padding: 1rem 1.2rem;
+      border-radius: 14px;
+      background: var(--sky-100);
+      border: 1px solid var(--sky-300);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.8rem;
+    }
+
+    .form-fallback p {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--sky-900);
+    }
+
+    /* Venue & Access Section with Background Photo (same-folder image) */
+    .venue-section {
+      position: relative;
+      background-image:
+        linear-gradient(180deg, rgba(240, 249, 255, 0.90) 0%, rgba(224, 242, 254, 0.86) 100%),
+        url("./minatomirai-ferris-wheel.jpg");
+      background-size: cover;
+      background-position: center;
+      border-top: 2px solid var(--sky-200);
+      border-bottom: 2px solid var(--sky-200);
+    }
+
+    body.no-bg-photos .venue-section,
+    body.high-contrast .venue-section {
+      background-image: none;
+      background-color: var(--sky-50);
+    }
+
+    .venue-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.4rem;
+      margin-bottom: 1.6rem;
+    }
+
+    .venue-card {
+      background: rgba(255, 255, 255, 0.95);
+      border: 1.5px solid var(--sky-300);
+      border-radius: 20px;
+      padding: 1.6rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .venue-role {
+      display: inline-block;
+      background: var(--sky-100);
+      color: var(--sky-800);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.5rem;
+    }
+
+    .venue-name {
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: var(--sky-900);
+      margin-bottom: 0.45rem;
+    }
+
+    .venue-detail {
+      font-size: 0.92rem;
+      color: var(--text-sub);
+      margin-bottom: 0.9rem;
+    }
+
+    .map-svg-box {
+      background: rgba(255, 255, 255, 0.96);
+      border: 1.5px solid var(--sky-300);
+      border-radius: 20px;
+      padding: 1.4rem;
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 1.4rem;
+    }
+
+    /* Yokohama Recommended Links Section */
+    .yk-cat-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .yk-cat-btn {
+      display: inline-block;
+      padding: 0.38rem 0.95rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--sky-800);
+      background: var(--white);
+      border: 1.5px solid var(--sky-300);
+      border-radius: 999px;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .yk-cat-btn:hover {
+      background: var(--sky-600);
+      color: var(--white);
+      border-color: var(--sky-600);
+    }
+
+    .yk-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.35rem;
+    }
+
+    .yk-card h3 {
+      font-size: 1.08rem;
+      font-weight: 900;
+      color: var(--sky-800);
+      border-bottom: 2px solid var(--sky-200);
+      padding-bottom: 0.5rem;
+      margin-bottom: 0.95rem;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .yk-link-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+    }
+
+    .yk-link-item a {
+      display: block;
+      padding: 0.85rem 1rem;
+      background: var(--sky-50);
+      border: 1px solid var(--sky-200);
+      border-radius: 12px;
+      text-decoration: none;
+      color: var(--text-main);
+      transition: all 0.2s ease;
+    }
+
+    .yk-link-item a:hover {
+      background: var(--white);
+      border-color: var(--sky-500);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-card);
+    }
+
+    .yk-link-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-weight: 900;
+      font-size: 0.95rem;
+      color: var(--sky-800);
+      margin-bottom: 0.25rem;
+    }
+
+    .yk-ext {
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: var(--white);
+      color: var(--sky-700);
+      border: 1px solid var(--sky-200);
+      padding: 0.1rem 0.5rem;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    .yk-link-desc {
+      font-size: 0.85rem;
+      color: var(--text-sub);
+      line-height: 1.55;
+    }
+
+    /* FAQ Accordion / List */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .faq-item {
+      border: 1px solid var(--sky-200);
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--white);
+    }
+
+    .faq-item dt {
+      padding: 0.85rem 1.1rem;
+      background: var(--sky-50);
+      color: var(--sky-900);
+      font-weight: 900;
+      font-size: 0.98rem;
+      border-bottom: 1px solid var(--sky-100);
+    }
+
+    .faq-item dt::before {
+      content: "Q. ";
+      color: var(--sky-600);
+      font-weight: 900;
+    }
+
+    .faq-item dd {
+      padding: 0.9rem 1.1rem;
+      font-size: 0.94rem;
+      color: var(--text-main);
+    }
+
+    .faq-item dd::before {
+      content: "A. ";
+      color: var(--amber-600);
+      font-weight: 900;
+    }
+
+    /* Contact & Privacy */
+    .contact-card {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.96), rgba(224, 242, 254, 0.95));
+      border: 2px solid var(--sky-400);
+      border-radius: 22px;
+      padding: 2rem;
+      box-shadow: var(--shadow-soft);
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 1.5rem;
+      align-items: center;
+      margin-bottom: 1.6rem;
+    }
+
+    .contact-school {
+      font-size: 1.28rem;
+      font-weight: 900;
+      color: var(--sky-900);
+      margin: 0.35rem 0 0.7rem;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      font-size: 0.96rem;
+      font-weight: 700;
+    }
+
+    .mail-copy-box {
+      background: var(--white);
+      border: 1.5px solid var(--sky-300);
+      border-radius: 14px;
+      padding: 1.2rem;
+      text-align: center;
+    }
+
+    .mail-address {
+      display: block;
+      font-family: monospace;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--sky-800);
+      background: var(--sky-50);
+      padding: 0.55rem 0.7rem;
+      border-radius: 8px;
+      margin: 0.5rem 0 0.85rem;
+      word-break: break-all;
+    }
+
+    .copy-btn {
+      background: var(--sky-600);
+      color: var(--white);
+      border: none;
+      border-radius: 10px;
+      padding: 0.6rem 1.2rem;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      width: 100%;
+      transition: background 0.2s ease;
+    }
+
+    .copy-btn:hover {
+      background: var(--sky-700);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--sky-900);
+      color: var(--sky-100);
+      text-align: center;
+      padding: 2.2rem 1rem;
+      font-size: 0.88rem;
+    }
+
+    .site-footer strong {
+      color: var(--white);
+      display: block;
+      font-size: 1.02rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .site-footer a {
+      color: var(--sky-200);
+    }
+
+    /* High Contrast Mode */
+    body.high-contrast {
+      background: #000000 !important;
+      color: #ffffff !important;
+    }
+
+    body.high-contrast .site-header,
+    body.high-contrast .hero-card,
+    body.high-contrast .countdown-card,
+    body.high-contrast .slide-switcher,
+    body.high-contrast .glass-panel,
+    body.high-contrast .lecture-card,
+    body.high-contrast .filter-bar,
+    body.high-contrast .bunkakai-card,
+    body.high-contrast .advisors-panel,
+    body.high-contrast .venue-card,
+    body.high-contrast .map-svg-box,
+    body.high-contrast .contact-card,
+    body.high-contrast .mail-copy-box,
+    body.high-contrast .hero-meta-item,
+    body.high-contrast .info-list li,
+    body.high-contrast .theme-box,
+    body.high-contrast .advisor-chip,
+    body.high-contrast .pref-quota-box,
+    body.high-contrast .doc-list li,
+    body.high-contrast .news-item,
+    body.high-contrast .app-meta-box,
+    body.high-contrast .faq-item,
+    body.high-contrast .faq-item dt,
+    body.high-contrast .form-fallback,
+    body.high-contrast .yk-cat-btn,
+    body.high-contrast .yk-link-item a,
+    body.high-contrast .yk-ext {
+      background: #111111 !important;
+      color: #ffffff !important;
+      border-color: #ffdd00 !important;
+      box-shadow: none !important;
+    }
+
+    body.high-contrast .hero-overlay {
+      background: #000000 !important;
+    }
+
+    body.high-contrast h1,
+    body.high-contrast h2,
+    body.high-contrast h3,
+    body.high-contrast .hero-title,
+    body.high-contrast .theme-main,
+    body.high-contrast .bk-title,
+    body.high-contrast .lecture-speaker,
+    body.high-contrast .venue-name,
+    body.high-contrast .contact-school,
+    body.high-contrast .nav-links a,
+    body.high-contrast .brand-text,
+    body.high-contrast .faq-item dt,
+    body.high-contrast .yk-link-head span:first-child {
+      color: #ffdd00 !important;
+    }
+
+    body.high-contrast .hero-title span {
+      background: none !important;
+    }
+
+    body.high-contrast p,
+    body.high-contrast dd,
+    body.high-contrast dt,
+    body.high-contrast span,
+    body.high-contrast td,
+    body.high-contrast li {
+      color: #ffffff !important;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-inner,
+      .overview-grid,
+      .lecture-grid,
+      .bunkakai-grid,
+      .two-col-grid,
+      .venue-grid,
+      .contact-card,
+      .app-meta-row,
+      .yk-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .site-header {
+        top: 0;
+      }
+
+      .menu-toggle {
+        display: inline-block;
+      }
+
+      .nav-links {
+        display: none;
+        width: 100%;
+        padding-top: 0.5rem;
+        border-top: 1px solid var(--sky-200);
+      }
+
+      .nav-links.open {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero-meta-grid,
+      .pref-badges-grid,
+      .nav-links.open {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-card {
+        padding: 1.5rem 1.25rem;
+      }
+    }
+
+    @media print {
+      .a11y-bar,
+      .site-header,
+      .slide-switcher,
+      .skip-link,
+      .hero-slides {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+      }
+      .glass-panel,
+      .hero-card,
+      .venue-card,
+      .contact-card {
+        box-shadow: none !important;
+        border: 1px solid #999 !important;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <div id="page-fixed-bg" aria-hidden="true"></div>
+
+  <!-- Accessibility Control Bar -->
+  <div class="a11y-bar" role="region" aria-label="表示設定バー">
+    <div class="a11y-inner">
+      <div class="a11y-label">
+        <span>🌊 関東甲越地区肢体不自由教育研究協議会【神奈川大会】</span>
+      </div>
+      <div class="a11y-controls">
+        <div class="a11y-group">
+          <span class="a11y-group-title">文字サイズ</span>
+          <button type="button" class="a11y-btn active" data-size="normal" onclick="setFontSize('normal', this)">標準</button>
+          <button type="button" class="a11y-btn" data-size="large" onclick="setFontSize('large', this)">大</button>
+          <button type="button" class="a11y-btn" data-size="xlarge" onclick="setFontSize('xlarge', this)">特大</button>
+        </div>
+        <div class="a11y-group">
+          <button type="button" class="a11y-btn" id="contrastToggle" onclick="toggleContrast()">ハイコントラスト</button>
+        </div>
+        <div class="a11y-group">
+          <button type="button" class="a11y-btn active" id="bgPhotoToggle" onclick="toggleBgPhotos()">背景写真：ON</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="site-header">
+    <div class="nav-inner">
+      <a href="#top" class="brand-title">
+        <span class="brand-badge">第64回 神奈川大会</span>
+        <span class="brand-text">
+          関東甲越地区肢体不自由教育研究協議会
+          <small>令和9年7月30日（金）横浜・みなとみらいエリア開催</small>
+        </span>
+      </a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav">メニュー</button>
+      <nav aria-label="メインナビゲーション">
+        <ul class="nav-links" id="primaryNav">
+          <li><a href="#news">新着情報</a></li>
+          <li><a href="#overview">大会概要</a></li>
+          <li><a href="#schedule">日程・講演</a></li>
+          <li><a href="#bunkakai">分科会（全10）</a></li>
+          <li><a href="#poster">ポスター・資料</a></li>
+          <li><a href="#application">参加申込み</a></li>
+          <li><a href="#venue">アクセス</a></li>
+          <li><a href="#yokohama-links">横浜おすすめリンク</a></li>
+          <li><a href="#faq">よくある質問</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-slides" aria-hidden="true">
+      <div class="hero-slide active" data-slide="0"></div>
+      <div class="hero-slide" data-slide="1"></div>
+      <div class="hero-slide" data-slide="2"></div>
+    </div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <div class="hero-card">
+        <div class="hero-pill-row">
+          <span class="pill-blue">令和9年度（2027年度）第64回大会</span>
+          <span class="pill-amber">一次案内（令和8年12月15日版）掲載中</span>
+        </div>
+        <p class="hero-subtitle">関東甲越地区肢体不自由教育研究協議会【神奈川大会】</p>
+        <h1 class="hero-title">
+          <span>ともに未来を創る肢体不自由教育の推進</span>
+        </h1>
+        <div class="theme-box">
+          <div class="theme-label">大会主題・サブテーマ</div>
+          <div class="theme-main">「ともに未来を創る肢体不自由教育の推進」</div>
+          <div class="theme-sub">～子どもの可能性を広げ「自らの人生を舵取りする力」を育む教育の充実に向けて～</div>
+        </div>
+        <dl class="hero-meta-grid">
+          <div class="hero-meta-item">
+            <dt>開催期日</dt>
+            <dd>令和9年（2027年）7月30日（金）</dd>
+          </div>
+          <div class="hero-meta-item">
+            <dt>開催会場（日本大通り駅 徒歩1〜5分）</dt>
+            <dd>横浜市開港記念会館 ／ ワークピア横浜</dd>
+          </div>
+          <div class="hero-meta-item">
+            <dt>主管校</dt>
+            <dd>横浜市立若葉台特別支援学校</dd>
+          </div>
+          <div class="hero-meta-item">
+            <dt>時間</dt>
+            <dd>9:00 受付開始 ～ 17:00 分科会終了</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="hero-side">
+        <div class="countdown-card">
+          <div class="countdown-heading">神奈川大会 開催まで</div>
+          <div class="countdown-date">2027年7月30日（金）9:30 開会</div>
+          <div class="countdown-boxes" id="countdownBoxes">
+            <div class="cd-unit">
+              <span class="cd-num" id="cdDays">---</span>
+              <span class="cd-txt">日</span>
+            </div>
+            <div class="cd-unit">
+              <span class="cd-num" id="cdHours">--</span>
+              <span class="cd-txt">時間</span>
+            </div>
+            <div class="cd-unit">
+              <span class="cd-num" id="cdMins">--</span>
+              <span class="cd-txt">分</span>
+            </div>
+          </div>
+          <div class="hero-cta-group">
+            <a href="#application" class="btn-primary">参加申込み・フォーム案内へ</a>
+            <a href="#bunkakai" class="btn-secondary">全10分科会・担当都県を見る</a>
+          </div>
+        </div>
+
+        <div class="slide-switcher" aria-label="背景風景の切り替え">
+          <span class="slide-switcher-label">みなとみらい背景：</span>
+          <div class="slide-btns">
+            <button type="button" class="slide-btn active" onclick="selectSlide(0, this)">観覧車</button>
+            <button type="button" class="slide-btn" onclick="selectSlide(1, this)">パノラマ</button>
+            <button type="button" class="slide-btn" onclick="selectSlide(2, this)">横浜港</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="main">
+    <!-- News Section -->
+    <section id="news" class="container" style="padding-bottom: 1rem;">
+      <div class="glass-panel">
+        <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 1rem;">
+          <h2 class="sub-heading" style="margin: 0; font-size: 1.25rem;">📢 新着情報・お知らせ</h2>
+          <span class="section-tag" style="margin: 0;">NEWS</span>
+        </div>
+        <p style="font-size: 0.94rem; color: var(--text-sub); margin-bottom: 1rem;">
+          令和9年度、第64回関東甲越地区肢体不自由教育研究協議会を神奈川県横浜市で開催します。関東甲越地区の肢体不自由教育に携わる教職員や関係者が集まり、記念講演、文部科学省講話、ポスター発表、分科会を通して、これからの肢体不自由教育についてともに考え、学びを深めます。
+        </p>
+        <ul class="news-list">
+          <li class="news-item">
+            <span class="news-date">令和8年12月15日</span>
+            <span class="news-text">一次案内（令和8年12月15日版）を反映しました。<strong>全10分科会の助言者</strong>、<strong>ポスター発表担当数（計34本）</strong>、および<strong>報告票・発表資料の提出期限（令和9年5月15日・5月22日）</strong>を掲載しています。</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">今後の予定</span>
+            <span class="news-text">記念講演の演題、各分科会の会場、参加申込み受付開始日、第2次案内等は、決定次第順次掲載します。</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="container">
+      <div class="section-header">
+        <span class="section-tag">OUTLINE</span>
+        <h2 class="section-title">大会開催要項・運営組織</h2>
+        <p class="section-desc">関東甲越地区の特別支援学校（肢体不自由）が横浜に集い、実践と研究を深めます。</p>
+      </div>
+
+      <div class="overview-grid">
+        <div class="glass-panel info-card">
+          <h3>🏛 主催・主管・副主管校</h3>
+          <ul class="info-list">
+            <li>
+              <span class="role-label">主催</span>
+              <span class="role-val">関東甲越地区特別支援学校肢体不自由教育校長会<br />関東甲越地区肢体不自由教育研究協議会</span>
+            </li>
+            <li>
+              <span class="role-label">主管校</span>
+              <span class="role-val">横浜市立若葉台特別支援学校</span>
+            </li>
+            <li>
+              <span class="role-label">副主管校（横浜市立特別支援学校 5校）</span>
+              <span class="role-val">
+                横浜市立上菅田特別支援学校 ／ 横浜市立中村特別支援学校<br />
+                横浜市立東俣野特別支援学校 ／ 横浜市立北綱島特別支援学校<br />
+                横浜市立左近山特別支援学校
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="glass-panel info-card">
+          <h3>🤝 後援団体・教育委員会</h3>
+          <ul class="info-list">
+            <li>
+              <span class="role-label">校長会関係</span>
+              <span class="role-val">全国特別支援学校肢体不自由教育校長会<br />神奈川県特別支援学校校長会</span>
+            </li>
+            <li>
+              <span class="role-label">教育委員会</span>
+              <span class="role-val">神奈川県教育委員会 ／ 横浜市教育委員会<br />川崎市教育委員会 ／ 横須賀市教育委員会</span>
+            </li>
+            <li>
+              <span class="role-label">教育団体</span>
+              <span class="role-val">神奈川県教育公務員弘済会</span>
+            </li>
+            <li>
+              <span class="role-label">大会参加に当たって</span>
+              <span class="role-val">参加対象、参加費、申込方法、昼食、資料の受取り方法、合理的配慮等の詳細は、二次案内でお知らせします。</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Schedule & Lectures Section -->
+    <section id="schedule" class="container" style="padding-top: 1rem;">
+      <div class="section-header">
+        <span class="section-tag">PROGRAM &amp; LECTURES</span>
+        <h2 class="section-title">期日・日程および記念講演・文部科学省講話</h2>
+        <p class="section-desc">令和9年7月30日（金）の全体日程と、記念講演・文部科学省講話のご案内です。</p>
+      </div>
+
+      <div class="lecture-grid">
+        <div class="lecture-card keynote">
+          <span class="lecture-badge">記念講演（10:00～11:20）</span>
+          <div class="lecture-org">一般社団法人日本意思決定支援ネットワーク（SDM-Japan）副代表・弁護士</div>
+          <div class="lecture-speaker">水島 俊彦 氏</div>
+          <div class="lecture-note">会場：横浜市開港記念会館 ／ 演題：決定後に掲載します。</div>
+        </div>
+
+        <div class="lecture-card">
+          <span class="lecture-badge">文部科学省講話（13:20～14:20）</span>
+          <div class="lecture-org">文部科学省初等中等教育局視学官（併）特別支援教育課特別支援教育調査官</div>
+          <div class="lecture-speaker">菅野 和彦 氏 <span style="font-size:0.85rem;font-weight:700;color:var(--sky-700);">（予定）</span></div>
+          <div class="lecture-note">会場：横浜市開港記念会館</div>
+        </div>
+      </div>
+
+      <div class="glass-panel">
+        <h3 class="sub-heading">📅 大会当日の日程（令和9年7月30日）</h3>
+        <div class="timeline-wrap">
+          <table class="timeline-table">
+            <thead>
+              <tr>
+                <th style="width: 175px;">時刻</th>
+                <th style="width: 240px;">内容</th>
+                <th>会場・備考</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="time-badge">9:00 ～ 9:30</span></td>
+                <td><strong>受付</strong></td>
+                <td>横浜市開港記念会館</td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">9:30 ～ 10:00</span></td>
+                <td><strong>開会式</strong></td>
+                <td>横浜市開港記念会館</td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">10:00 ～ 11:20</span></td>
+                <td><strong>記念講演</strong></td>
+                <td>講師：水島 俊彦 氏（SDM-Japan 副代表・弁護士）／ 横浜市開港記念会館</td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">11:20 ～ 12:20</span></td>
+                <td><strong>ポスター発表</strong></td>
+                <td>横浜市開港記念会館</td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">12:20 ～ 13:20</span></td>
+                <td><strong>昼食</strong></td>
+                <td>昼食の取扱いは二次案内でお知らせします</td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">13:20 ～ 14:20</span></td>
+                <td><strong>文部科学省講話</strong></td>
+                <td>講師：菅野 和彦 氏（文部科学省視学官・特別支援教育調査官）／ 横浜市開港記念会館</td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">14:20 ～ 14:50</span></td>
+                <td><strong>閉会式（指導講評含む）</strong></td>
+                <td>横浜市開港記念会館</td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">14:50 ～ 15:20</span></td>
+                <td><strong>移動・準備</strong></td>
+                <td>各分科会会場（横浜市開港記念会館 ／ ワークピア横浜）へ移動</td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">15:20 ～ 17:00</span></td>
+                <td><strong>分科会（第1～第10分科会）</strong></td>
+                <td>横浜市開港記念会館 ／ ワークピア横浜（<strong>終了後、分科会ごとに解散</strong>）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="note-banner">
+          <strong>ご案内：</strong>
+          <ul class="bullet-list" style="margin-top: 0.35rem;">
+            <li>進行状況により、時刻が前後する場合があります。</li>
+            <li>分科会によって会場が異なります。受付場所、昼食、会場間の移動方法等は二次案内でお知らせします。</li>
+            <li>講演・講話の演題、講師紹介、講演資料の取扱い等は、内容が確定した後に掲載します。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Break Band -->
+    <div class="visual-band">
+      <div class="visual-band-inner">
+        <h3>開港の歴史と未来が交差する横浜・みなとみらい</h3>
+        <p>関東甲越1都8県の知見を持ち寄り、子どもの「自らの人生を舵取りする力」をともに考えます。</p>
+      </div>
+    </div>
+
+    <!-- Subcommittees Section -->
+    <section id="bunkakai" class="container">
+      <div class="section-header">
+        <span class="section-tag">SUBCOMMITTEES</span>
+        <h2 class="section-title">分科会のご案内（全10分科会・助言者）</h2>
+        <p class="section-desc">全10分科会の研究テーマ・提案担当都県・助言者を掲載しています。都県ボタンから該当分科会を絞り込めます。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="pref-filters" role="group" aria-label="都県別フィルター">
+          <button type="button" class="pref-btn active" onclick="filterPref('ALL', this)">すべて表示（10）</button>
+          <button type="button" class="pref-btn" onclick="filterPref('東京', this)">東京都</button>
+          <button type="button" class="pref-btn" onclick="filterPref('神奈川', this)">神奈川県</button>
+          <button type="button" class="pref-btn" onclick="filterPref('埼玉', this)">埼玉県</button>
+          <button type="button" class="pref-btn" onclick="filterPref('千葉', this)">千葉県</button>
+          <button type="button" class="pref-btn" onclick="filterPref('群馬', this)">群馬県</button>
+          <button type="button" class="pref-btn" onclick="filterPref('栃木', this)">栃木県</button>
+          <button type="button" class="pref-btn" onclick="filterPref('茨城', this)">茨城県</button>
+          <button type="button" class="pref-btn" onclick="filterPref('山梨', this)">山梨県</button>
+          <button type="button" class="pref-btn" onclick="filterPref('新潟', this)">新潟県</button>
+        </div>
+        <div class="view-toggle" role="group" aria-label="表示形式切替">
+          <button type="button" class="view-btn active" id="btnCardView" onclick="setBunkakaiView('card')">カード表示</button>
+          <button type="button" class="view-btn" id="btnTableView" onclick="setBunkakaiView('table')">一覧表表示</button>
+        </div>
+      </div>
+
+      <!-- Card View -->
+      <div class="bunkakai-grid" id="bunkakaiCardContainer"></div>
+
+      <!-- Table View -->
+      <div class="glass-panel timeline-wrap" id="bunkakaiTableContainer" style="display: none;">
+        <table class="timeline-table">
+          <thead>
+            <tr>
+              <th style="width: 115px;">分科会</th>
+              <th style="width: 245px;">分科会名</th>
+              <th>研究テーマ・柱</th>
+              <th style="width: 155px;">提案担当都県</th>
+              <th style="width: 265px;">助言者</th>
+            </tr>
+          </thead>
+          <tbody id="bunkakaiTableBody"></tbody>
+        </table>
+      </div>
+
+      <!-- Advisors Note -->
+      <div class="note-banner" style="margin-top: 1.5rem;">
+        <strong>分科会に関するご案内：</strong>
+        各分科会の会場（横浜市開港記念会館 または ワークピア横浜）および分科会提案資料（PDF）の閲覧方法・公開期間は、決定後に掲載します。
+      </div>
+    </section>
+
+    <!-- Poster & Downloads Section -->
+    <section id="poster" class="container" style="padding-top: 1rem;">
+      <div class="section-header">
+        <span class="section-tag">POSTERS &amp; DOWNLOADS</span>
+        <h2 class="section-title">ポスター発表・大会資料・各種様式</h2>
+        <p class="section-desc">ポスター発表の担当都県および、大会案内・各種提出様式の掲載・提出スケジュールです。</p>
+      </div>
+
+      <div class="two-col-grid">
+        <div class="glass-panel">
+          <h3 class="sub-heading">📊 ポスター発表担当数（計34本 ／ 11:20～ 横浜市開港記念会館）</h3>
+          <p style="font-size: 0.9rem; color: var(--text-sub); margin-bottom: 0.75rem;">
+            関東甲越地区の1都8県から計34本の実践・研究発表が行われます（発表題目・詳細な掲示場所は決定後に掲載します）。
+          </p>
+          <div class="pref-badges-grid">
+            <div class="pref-quota-box"><strong>東京都</strong><span>割り当て：8</span></div>
+            <div class="pref-quota-box"><strong>埼玉県</strong><span>割り当て：6</span></div>
+            <div class="pref-quota-box"><strong>千葉県</strong><span>割り当て：6</span></div>
+            <div class="pref-quota-box"><strong>山梨県</strong><span>割り当て：2</span></div>
+            <div class="pref-quota-box"><strong>栃木県</strong><span>割り当て：2</span></div>
+            <div class="pref-quota-box"><strong>茨城県</strong><span>割り当て：2</span></div>
+            <div class="pref-quota-box"><strong>群馬県</strong><span>割り当て：2</span></div>
+            <div class="pref-quota-box"><strong>新潟県</strong><span>割り当て：2</span></div>
+            <div class="pref-quota-box" style="background: #e0f2fe; border-color: var(--sky-400);">
+              <strong>神奈川県（開催県）</strong><span>割り当て：6</span>
+            </div>
+          </div>
+          <div style="margin-top: 0.7rem; text-align: right; font-size: 0.88rem; font-weight: 900; color: var(--sky-900);">
+            合計：34本
+          </div>
+        </div>
+
+        <div class="glass-panel">
+          <h3 class="sub-heading">📄 大会資料・各種様式・提出期限</h3>
+          <ul class="doc-list">
+            <li>
+              <span><a href="./一次案内３【R081215】.docx" target="_blank" rel="noopener">一次案内（令和8年12月15日版）</a></span>
+              <span class="status-badge ready">掲載中</span>
+            </li>
+            <li>
+              <span>【様式1】分科会報告票 ／ 【様式2】ポスター発表報告票</span>
+              <span class="status-badge ready">提出期限：令和9年5月15日（金）</span>
+            </li>
+            <li>
+              <span>分科会提案資料（PDF） ／ ポスター発表資料（PDF）</span>
+              <span class="status-badge ready">提出期限：令和9年5月22日（金）</span>
+            </li>
+            <li>
+              <span>第2次案内 ／ 大会開催要項 ／ 当日案内</span>
+              <span class="status-badge">準備中</span>
+            </li>
+          </ul>
+          <ul class="bullet-list" style="margin-top: 0.85rem; font-size: 0.86rem; color: var(--text-sub);">
+            <li>分科会提案資料・ポスター発表資料の提出方法は別紙をご参照ください。</li>
+            <li>資料の無断転載、二次配布、内容の改変はご遠慮ください。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Application Section -->
+    <section id="application" class="container" style="padding-top: 1rem;">
+      <div class="section-header">
+        <span class="section-tag">REGISTRATION</span>
+        <h2 class="section-title">参加申込み</h2>
+        <p class="section-desc">神奈川大会への参加を希望される方は、申込期間内に下記の専用申込フォームからお申し込みください。</p>
+      </div>
+
+      <div class="glass-panel">
+        <dl class="app-meta-row">
+          <div class="app-meta-box">
+            <dt>申込期間</dt>
+            <dd>要確認（決定後に掲載します）</dd>
+          </div>
+          <div class="app-meta-box">
+            <dt>参加費</dt>
+            <dd>要確認（決定後に掲載します）</dd>
+          </div>
+        </dl>
+
+        <div class="two-col-grid" style="margin-bottom: 1.4rem;">
+          <div>
+            <h3 class="sub-heading">📝 申込方法</h3>
+            <ol class="bullet-list">
+              <li>下記の「参加申込フォーム」に必要事項（参加分科会・お弁当の有無など）を入力してください。</li>
+              <li>入力内容を確認して「送信」ボタンを押してください。</li>
+              <li>送信後に表示される受付完了画面（および回答のコピーメール）をご確認ください。</li>
+            </ol>
+          </div>
+          <div>
+            <h3 class="sub-heading">✅ 申込み前の確認・合理的配慮について</h3>
+            <ul class="bullet-list">
+              <li>参加を希望する分科会（第1～第10分科会）および昼食のお弁当の要・不要を事前にご確認ください。</li>
+              <li>会場で必要となる配慮（車椅子利用、介助者の同伴、手話通訳等）がある場合は、フォームに具体的にご入力ください。</li>
+              <li>申込内容の変更や参加の取消しは、<a href="#contact">お問い合わせ先</a>へご連絡ください。</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 id="application-form" class="sub-heading">💻 参加申込フォーム</h3>
+        <p style="font-size: 0.92rem; color: var(--text-sub); margin-bottom: 0.6rem;">
+          以下のフォームに直接入力して送信してください。別画面で大きく入力したい場合は、下の「別ウィンドウでフォームを開く」ボタンをご利用ください。
+        </p>
+
+        <div class="form-embed-wrap">
+          <iframe
+            class="form-embed-frame"
+            src="GOOGLE_FORM_EMBED_URL"
+            title="第64回関東甲越地区肢体不自由教育研究協議会 神奈川大会 参加申込フォーム"
+            loading="lazy">
+            読み込んでいます…
+          </iframe>
+        </div>
+
+        <div class="form-fallback">
+          <p>フォームが表示されない場合や、別画面で大きく入力したい場合：</p>
+          <a class="btn-primary" href="GOOGLE_FORM_DIRECT_URL" target="_blank" rel="noopener">別ウィンドウでフォームを開く</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Venue & Access Section -->
+    <section id="venue" class="venue-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">VENUE &amp; ACCESS</span>
+          <h2 class="section-title">会場案内・アクセス</h2>
+          <p class="section-desc">両会場ともみなとみらい線「日本大通り駅」から徒歩約1分～5分の至近距離です。</p>
+        </div>
+
+        <div class="venue-grid">
+          <div class="venue-card">
+            <span class="venue-role">開会式・記念講演・ポスター発表・講話・閉会式・一部の分科会</span>
+            <h3 class="venue-name">横浜市開港記念会館（ジャックの塔）</h3>
+            <div class="venue-detail">
+              📍 〒231-0005 横浜市中区本町1丁目6番地の6<br />
+              🚃 みなとみらい線「日本大通り駅」1番出口より <strong>徒歩約1分</strong>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%96%8B%E6%B8%AF%E8%A8%98%E5%BF%B5%E4%BC%9A%E9%A4%A8" target="_blank" rel="noopener" class="btn-secondary">Google マップで開く</a>
+          </div>
+
+          <div class="venue-card">
+            <span class="venue-role">一部の分科会会場</span>
+            <h3 class="venue-name">ワークピア横浜</h3>
+            <div class="venue-detail">
+              📍 〒231-0023 横浜市中区山下町24番地1<br />
+              🚃 みなとみらい線「日本大通り駅」3番出口より <strong>徒歩約5分</strong>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%94%E3%82%A2%E6%A8%AA%E6%B5%9C" target="_blank" rel="noopener" class="btn-secondary">Google マップで開く</a>
+          </div>
+        </div>
+
+        <!-- Original SVG Access Map -->
+        <div class="map-svg-box">
+          <h3 style="font-size: 1rem; font-weight: 900; color: var(--sky-900); margin-bottom: 0.75rem; text-align: center;">
+            🗺 日本大通り駅からの会場位置関係イラストマップ
+          </h3>
+          <svg viewBox="0 0 820 270" width="100%" height="auto" role="img" aria-label="日本大通り駅から横浜市開港記念会館およびワークピア横浜への案内図">
+            <defs>
+              <linearGradient id="seaGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#bae6fd" />
+                <stop offset="100%" stop-color="#7dd3fc" />
+              </linearGradient>
+            </defs>
+            <rect x="0" y="0" width="820" height="270" rx="16" fill="#f0f9ff" />
+            <path d="M560,0 L820,0 L820,270 L640,270 Q600,140 560,0 Z" fill="url(#seaGrad)" opacity="0.65" />
+            <text x="720" y="55" font-size="14" font-weight="bold" fill="#0369a1" text-anchor="middle">横浜港・山下公園方面</text>
+            <path d="M660,90 Q685,82 710,90 T760,90" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" />
+            <path d="M675,115 Q700,107 725,115 T775,115" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" />
+
+            <line x1="70" y1="145" x2="620" y2="145" stroke="#ffffff" stroke-width="22" stroke-linecap="round" />
+            <line x1="70" y1="145" x2="620" y2="145" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6,6" />
+            <line x1="250" y1="30" x2="250" y2="245" stroke="#ffffff" stroke-width="20" stroke-linecap="round" />
+            <line x1="480" y1="45" x2="480" y2="245" stroke="#ffffff" stroke-width="18" stroke-linecap="round" />
+
+            <line x1="40" y1="215" x2="540" y2="215" stroke="#0284c7" stroke-width="6" stroke-dasharray="10,4" />
+            <rect x="155" y="193" width="190" height="42" rx="10" fill="#0284c7" />
+            <text x="250" y="212" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">みなとみらい線</text>
+            <text x="250" y="228" font-size="13" font-weight="bold" fill="#fef08a" text-anchor="middle">日本大通り駅</text>
+
+            <rect x="115" y="42" width="245" height="74" rx="14" fill="#ffffff" stroke="#0284c7" stroke-width="3" />
+            <rect x="125" y="50" width="90" height="20" rx="6" fill="#0284c7" />
+            <text x="170" y="64" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">徒歩 約1分</text>
+            <text x="237" y="88" font-size="14" font-weight="bold" fill="#0c4a6e" text-anchor="middle">横浜市開港記念会館</text>
+            <text x="237" y="106" font-size="11" fill="#335577" text-anchor="middle">全体会・講演・ポスター・分科会</text>
+
+            <path d="M235,190 L235,122" stroke="#f59e0b" stroke-width="4" stroke-linecap="round" />
+            <polygon points="235,116 229,127 241,127" fill="#f59e0b" />
+
+            <rect x="385" y="62" width="215" height="74" rx="14" fill="#ffffff" stroke="#0ea5e9" stroke-width="3" />
+            <rect x="395" y="70" width="90" height="20" rx="6" fill="#0ea5e9" />
+            <text x="440" y="84" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">徒歩 約5分</text>
+            <text x="492" y="108" font-size="14" font-weight="bold" fill="#0c4a6e" text-anchor="middle">ワークピア横浜</text>
+            <text x="492" y="126" font-size="11" fill="#335577" text-anchor="middle">分科会会場（山下町24-1）</text>
+
+            <path d="M348,205 L465,142" stroke="#f59e0b" stroke-width="4" stroke-linecap="round" />
+            <polygon points="472,138 459,138 465,149" fill="#f59e0b" />
+          </svg>
+        </div>
+
+        <div class="glass-panel">
+          <h3 class="sub-heading">🚃 来場時のお願い</h3>
+          <ul class="bullet-list">
+            <li>公共交通機関の利用を基本としてご案内する予定です。正式な来場方法は二次案内をご確認ください。</li>
+            <li>会場間を移動する場合があります。参加する分科会の会場を事前にご確認ください。</li>
+            <li>車椅子での移動経路、エレベーター、バリアフリートイレ等の情報は、確認後に掲載します。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Yokohama Recommended Links Section -->
+    <section id="yokohama-links" class="container" style="padding-bottom: 1rem;">
+      <div class="section-header">
+        <span class="section-tag">YOKOHAMA GUIDE</span>
+        <h2 class="section-title">横浜おすすめリンク集</h2>
+        <p class="section-desc">大会参加にあわせてご活用いただける、横浜のグルメ・交通・観光・駐車場・バリアフリー・宿泊に関する公式案内リンクです。</p>
+      </div>
+
+      <nav class="yk-cat-nav" aria-label="横浜おすすめリンク カテゴリ移動">
+        <a href="#yk-gourmet" class="yk-cat-btn">🍽 グルメ</a>
+        <a href="#yk-transport" class="yk-cat-btn">🚃 交通</a>
+        <a href="#yk-spots" class="yk-cat-btn">🎡 観光スポット</a>
+        <a href="#yk-parking" class="yk-cat-btn">🅿️ 駐車場</a>
+        <a href="#yk-barrier-free" class="yk-cat-btn">♿ バリアフリー</a>
+        <a href="#yk-hotel" class="yk-cat-btn">🏨 宿泊案内</a>
+      </nav>
+
+      <div class="yk-grid">
+        <!-- グルメ・会場周辺ランチ -->
+        <div id="yk-gourmet" class="glass-panel yk-card">
+          <h3>🍽 グルメ・会場周辺の昼食検索</h3>
+          <ul class="yk-link-list">
+            <li class="yk-link-item">
+              <a href="https://www.google.com/maps/search/?api=1&query=%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%96%8B%E6%B8%AF%E8%A8%98%E5%BF%B5%E4%BC%9A%E9%A4%A8+%E3%83%A9%E3%83%B3%E3%83%81" target="_blank" rel="noopener noreferrer">
+                <div class="yk-link-head">
+                  <span>横浜市開港記念会館・日本大通り駅周辺のランチ検索</span>
+                  <span class="yk-ext">Google マップ ↗</span>
+                </div>
+                <p class="yk-link-desc">開港記念会館から徒歩1〜5分圏内（日本大通り・本町周辺）のカフェ・定食・レストランを地図から探せます。</p>
+              </a>
+            </li>
+            <li class="yk-link-item">
+              <a href="https://www.google.com/maps/search/?api=1&query=%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%94%E3%82%A2%E6%A8%AA%E6%B5%9C+%E3%83%A9%E3%83%B3%E3%83%81" target="_blank" rel="noopener noreferrer">
+                <div class="yk-link-head">
+                  <span>ワークピア横浜・山下町周辺のランチ検索</span>
+                  <span class="yk-ext">Google マップ ↗</span>
+                </div>
+                <p class="yk-link-desc">ワークピア横浜・山下公園・大さん橋入口周辺で昼食をとれる飲食店を一覧・地図で確認できます。</p>
+              </a>
+            </li>
+            <li class="yk-link-item">
+              <a href="https://www.chinatown.or.jp/" target="_blank" rel="noopener noreferrer">
+                <div class="yk-link-head">
+                  <span>横浜中華街 公式サイト（徒歩約5〜8分）</span>
+                  <span class="yk-ext">公式サイト ↗</span>
+                </div>
+                <p class="yk-link-desc">会場から徒歩圏内の中華街エリア。ランチセットのある中華料理店や軽食店をジャンル別に検索できます。</p>
+              </a>
+            </li>
+            <li class="yk-link-item">
+              <a href="https://www.welcome.city.yokohama.jp/gourmet/hot_list.php" target="_blank" rel="noopener noreferrer">
+                <div class="yk-link-head">
+                  <span>横浜市観光情報サイト レストランガイド</span>
+                  <span class="yk-ext">公式サイト ↗</span>
+                </div>
+                <p class="yk-link-desc">関内・中華街・みなとみらいエリア別のレストラン情報を掲載しています。</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 交通 -->
+        <div id="yk-transport" class="glass-panel yk-card">
+          <h3>🚃 交通</h3>
+          <ul class="yk-link-list">
+            <li class="yk-link-item">
+              <a href="https://navi.hamabus.city.yokohama.lg.jp/koutuu/pc/map/Top" target="_blank" rel="noopener noreferrer">
+                <div class="yk-link-head">
+                  <span>横浜市営バス・地下鉄 乗換・時刻表検索</span>
+                  <span class="yk-ext">公式サイト ↗</span>
+                </div>
+                <p class="yk-link-desc">市営バス・市営地下鉄の経路・運賃検索、時刻表やバスの接近情報を確認できます。</p>
+              </a>
+            </li>
+            <li class="yk-link-item">
+              <a href="https://www.mm21railway.co.jp/" target="_blank" rel="noopener noreferrer">
+                <div class="yk-link-head">
+                  <span>みなとみらい線 公式サイト</span>
+                  <span class="yk-ext">公式サイト ↗</span>
+                </div>
+                <p class="yk-link-desc">横浜駅〜元町・中華街駅を結ぶみなとみらい線の運行情報、路線図、駅構内図を案内しています。</p>
+              </a>
+            </li>
+            <li class="yk-link-item">
+              <a href="https://www.city.yokohama.lg.jp/kotsu/bus/" target="_blank" rel="noopener noreferrer">
+                <div class="yk-link-head">
+                  <span>横浜市営バス 総合案内</span>
+                  <span class="yk-ext">公式サイト ↗</span>
+                </div>
+                <p class="yk-link-desc">観光スポット周遊バスや一日乗車券、路線図などの利用案内ページです。</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 観光スポット -->
+        <div id="yk-spots" class="glass-panel yk-card">
+          <h3>🎡 観光スポット</h3>
+          <ul class="yk-link-list">
+            <li class="yk-link-item">
+              <a href="https://www.yokohama-akarenga.jp/" target="_blank" rel="noopener noreferrer">
+                <div class="yk-link-head">
+                  <span>横浜赤レンガ倉庫 公式サイト</span>
+                  <span class="yk-ext">公式サイト ↗</span>
+                </div>
+                <p class="yk-link-desc">歴史的建造物を活かしたショッピング・グルメ・季節イベントの最新情報を確認できます。</p>
+              </a>
+            </li>
+            <li class="yk-link-item">
+              <a href="https://www.welcome.city.yokohama.jp/accessibility/spot/list.php" target="_blank" rel="noopener noreferrer">
+                <div class="yk-link-head">
+                  <span>横浜市内の主要観光施設一覧</span>
+                  <span class="yk-ext">公式サイト ↗</span>
+                </div>
+                <p class="yk-link-desc">みなとみらい・中華街・山手エリアなどの代表的な観光施設の概要や設備情報を一覧で確認できます。</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 駐車場 -->
+        <div id="yk-parking" class="glass-panel yk-card">
+          <h3>🅿️ 駐車場</h3>
+          <ul class="yk-link-list">
+            <li class="yk-link-item">
+              <a href="https://yokohama-parking-guidesystem.jp/" target="_blank" rel="noopener noreferrer">
+                <div class="yk-link-head">
+                  <span>横浜市駐車場案内システム</span>
+                  <span class="yk-ext">公式サイト ↗</span>
+                </div>
+                <p class="yk-link-desc">横浜市駐車場協議会加盟の駐車場について、場所や空き状況・料金案内を検索できます。</p>
+              </a>
+            </li>
+            <li class="yk-link-item">
+              <a href="https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/kotsu/toshikotsu/chushajo/parking.html" target="_blank" rel="noopener noreferrer">
+                <div class="yk-link-head">
+                  <span>横浜市 駐車場の案内（観光バス・二輪車ほか）</span>
+                  <span class="yk-ext">公式サイト ↗</span>
+                </div>
+                <p class="yk-link-desc">中華街・山下町・みなとみらい21地区の観光バス駐車場マップや自動二輪車駐車場の案内です。</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- バリアフリー -->
+        <div id="yk-barrier-free" class="glass-panel yk-card">
+          <h3>♿ バリアフリー</h3>
+          <ul class="yk-link-list">
+            <li class="yk-link-item">
+              <a href="https://www.welcome.city.yokohama.jp/accessibility/" target="_blank" rel="noopener noreferrer">
+                <div class="yk-link-head">
+                  <span>横浜観光バリアフリー情報</span>
+                  <span class="yk-ext">公式サイト ↗</span>
+                </div>
+                <p class="yk-link-desc">車いす対応ルートやモデルコースマップ、多機能トイレ・スロープなどのバリアフリー情報をまとめています。</p>
+              </a>
+            </li>
+            <li class="yk-link-item">
+              <a href="https://www.welcome.city.yokohama.jp/accessibility/spot/list.php" target="_blank" rel="noopener noreferrer">
+                <div class="yk-link-head">
+                  <span>観光施設のバリアフリー対応状況検索</span>
+                  <span class="yk-ext">公式サイト ↗</span>
+                </div>
+                <p class="yk-link-desc">各観光施設の障害者対応駐車場、エレベーター、オストメイト対応、車いす貸出の有無を確認できます。</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 宿泊案内 -->
+        <div id="yk-hotel" class="glass-panel yk-card">
+          <h3>🏨 宿泊案内</h3>
+          <ul class="yk-link-list">
+            <li class="yk-link-item">
+              <a href="https://www.welcome.city.yokohama.jp/hotel/list/" target="_blank" rel="noopener noreferrer">
+                <div class="yk-link-head">
+                  <span>横浜市内のホテル一覧（横浜市観光協会）</span>
+                  <span class="yk-ext">公式サイト ↗</span>
+                </div>
+                <p class="yk-link-desc">横浜駅・みなとみらい21・関内・山下公園・新横浜などエリア別のホテル一覧と連絡先を確認できます。</p>
+              </a>
+            </li>
+            <li class="yk-link-item">
+              <a href="https://www.welcome.city.yokohama.jp/cruise/hotel/" target="_blank" rel="noopener noreferrer">
+                <div class="yk-link-head">
+                  <span>横浜主要ホテル情報（横浜市観光協会）</span>
+                  <span class="yk-ext">公式サイト ↗</span>
+                </div>
+                <p class="yk-link-desc">みなとみらいや山下町周辺の主要ホテルの特徴・アクセス・公式サイトへのリンクを掲載しています。</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="container" style="padding-bottom: 1rem;">
+      <div class="section-header">
+        <span class="section-tag">FAQ</span>
+        <h2 class="section-title">よくある質問</h2>
+        <p class="section-desc">大会参加や申込み、会場配慮に関するよくあるご質問をまとめました。</p>
+      </div>
+
+      <dl class="faq-list">
+        <div class="faq-item">
+          <dt>誰が参加できますか。</dt>
+          <dd>参加対象は、決定後に二次案内でお知らせします。</dd>
+        </div>
+        <div class="faq-item">
+          <dt>参加申込みはいつから始まりますか。</dt>
+          <dd>申込開始日と申込期限は、決定後にこのホームページでお知らせします。</dd>
+        </div>
+        <div class="faq-item">
+          <dt>参加費はいくらですか。</dt>
+          <dd>参加費は現在確認中です。決定後に参加申込み欄へ掲載します。</dd>
+        </div>
+        <div class="faq-item">
+          <dt>当日の参加はできますか。</dt>
+          <dd>当日参加の取扱いは確認中です。原則として、申込期間内にお申し込みください。</dd>
+        </div>
+        <div class="faq-item">
+          <dt>分科会は自由に選べますか。</dt>
+          <dd>参加申込みの際に、希望する分科会を選択していただく予定です。定員や選択方法は決定後にお知らせします。</dd>
+        </div>
+        <div class="faq-item">
+          <dt>分科会の会場はどこですか。</dt>
+          <dd>横浜市開港記念会館またはワークピア横浜で行います。分科会ごとの会場は決定後に掲載します。</dd>
+        </div>
+        <div class="faq-item">
+          <dt>昼食の申込みはできますか。</dt>
+          <dd>昼食の取扱いは確認中です。購入方法や飲食場所等は、二次案内でお知らせします。</dd>
+        </div>
+        <div class="faq-item">
+          <dt>車椅子を使用しています。会場で配慮を受けられますか。</dt>
+          <dd>必要な配慮がある場合は、参加申込みの際に具体的にお知らせください。内容を確認し、可能な範囲で対応を検討します。</dd>
+        </div>
+        <div class="faq-item">
+          <dt>介助者の入場には申込みが必要ですか。</dt>
+          <dd>介助者の申込方法や参加費の取扱いは確認中です。決定後にお知らせします。</dd>
+        </div>
+        <div class="faq-item">
+          <dt>申込内容を変更・取消ししたい場合はどうすればよいですか。</dt>
+          <dd>大会事務局（主管校）へ、所属、氏名、変更または取消しの内容をご連絡ください。個人情報保護のため、申込内容をメール本文へ必要以上に記載しないようお願いします。</dd>
+        </div>
+        <div class="faq-item">
+          <dt>大会資料はどこで確認できますか。</dt>
+          <dd>このホームページの「ポスター・資料」欄に順次掲載します。</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- Contact & Privacy Section -->
+    <section id="contact" class="container">
+      <div class="section-header">
+        <span class="section-tag">CONTACT &amp; PRIVACY</span>
+        <h2 class="section-title">お問い合わせ・個人情報の取扱い</h2>
+        <p class="section-desc">大会運営や参加申込みに関するお問い合わせは、下記主管校までご連絡ください。</p>
+      </div>
+
+      <div class="contact-card">
+        <div>
+          <span class="pill-blue">神奈川大会 主管校</span>
+          <h3 class="contact-school">横浜市立若葉台特別支援学校</h3>
+          <div class="contact-details">
+            <div>👤 担当窓口：副校長　竹田 智之</div>
+            <div>📞 電話番号：<a href="tel:0459231300">045-923-1300</a></div>
+            <div>✉️ メール：<a href="mailto:ky-h-wakabadai@city.yokohama.lg.jp">ky-h-wakabadai@city.yokohama.lg.jp</a></div>
+          </div>
+          <ul class="bullet-list" style="margin-top: 0.9rem; font-size: 0.86rem; color: var(--text-sub);">
+            <li>メールの件名には「神奈川大会について」と入力し、所属名・氏名・連絡先・お問い合わせ内容をお知らせください。</li>
+            <li>個人の医療情報など、必要以上に詳しい個人情報を通常のメールで送信しないようお願いします。</li>
+          </ul>
+        </div>
+
+        <div class="mail-copy-box">
+          <div style="font-size: 0.84rem; font-weight: 700; color: var(--sky-800);">事務局メールアドレス</div>
+          <span class="mail-address" id="mailAddrText">ky-h-wakabadai@city.yokohama.lg.jp</span>
+          <button type="button" class="copy-btn" id="copyMailBtn" onclick="copyMail()">📋 メールアドレスをコピー</button>
+        </div>
+      </div>
+
+      <div id="privacy" class="glass-panel">
+        <h3 class="sub-heading">🔒 個人情報の取扱いについて</h3>
+        <p style="font-size: 0.94rem; margin-bottom: 0.75rem;">
+          関東甲越地区肢体不自由教育研究協議会神奈川大会では、参加申込みやお問い合わせ等で取得した個人情報を、大会参加者の確認、分科会の参加者数調整、大会に関する連絡、必要な配慮の確認、問い合わせへの回答および大会運営に必要な資料作成の目的に限って適切に管理・利用します。
+        </p>
+        <ul class="bullet-list" style="font-size: 0.9rem; color: var(--text-sub);">
+          <li>法令に基づく場合を除き、本人の同意なく第三者に提供しません（大会運営上必要な範囲で主管校・副主管校・会場担当者等が共有する場合があります）。</li>
+          <li>個人情報の保管期間・廃棄方法（<strong>保管期間：要確認</strong>）および当日の記録写真撮影・掲載方針については、決定後に明示します。</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <strong>令和9年度 第64回関東甲越地区肢体不自由教育研究協議会【神奈川大会】</strong>
+    <p>主管：横浜市立若葉台特別支援学校 ／ 神奈川大会準備委員会（一次案内：令和8年12月15日版）</p>
+    <p style="margin-top: 0.35rem; font-size: 0.82rem;">背景写真：横浜・みなとみらい周辺 ／ <a href="#top">ページの先頭へ戻る</a></p>
+  </footer>
+
+  <script>
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById("menuToggle");
+    const primaryNav = document.getElementById("primaryNav");
+    if (menuToggle && primaryNav) {
+      menuToggle.addEventListener("click", () => {
+        const isOpen = primaryNav.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+        menuToggle.textContent = isOpen ? "閉じる" : "メニュー";
+      });
+      primaryNav.addEventListener("click", (e) => {
+        if (e.target.closest("a") && window.matchMedia("(max-width: 960px)").matches) {
+          primaryNav.classList.remove("open");
+          menuToggle.setAttribute("aria-expanded", "false");
+          menuToggle.textContent = "メニュー";
+        }
+      });
+    }
+
+    // Subcommittee Data (All 10 from Preliminary Notice R08.12.15)
+    const bunkakaiData = [
+      {
+        num: "第1分科会",
+        name: "授業改善",
+        theme: "主体的・対話的で深い学びの実現",
+        teian: "東京",
+        tanto: "埼玉",
+        advisorAffil: "東京学芸大学 教育学部 講師",
+        advisorName: "内海 友加利 氏"
+      },
+      {
+        num: "第2分科会",
+        name: "学習指導Ⅰ（準ずる教育課程）",
+        theme: "教科等の相互の関連と学びの地図",
+        teian: "神奈川",
+        tanto: "群馬",
+        advisorAffil: "独立行政法人国立特別支援教育総合研究所 主任研究員",
+        advisorName: "杉林 寛仁 氏"
+      },
+      {
+        num: "第3分科会",
+        name: "学習指導Ⅱ（知的代替の教育課程）",
+        theme: "どのように学び、何が身に付いたか",
+        teian: "埼玉",
+        tanto: "千葉",
+        advisorAffil: "独立行政法人国立特別支援教育総合研究所 主任研究員",
+        advisorName: "藤本 雄司 氏"
+      },
+      {
+        num: "第4分科会",
+        name: "学習指導Ⅲ（自立活動主の教育課程）",
+        theme: "実態把握と目標、内容設定の関連",
+        teian: "東京",
+        tanto: "神奈川",
+        advisorAffil: "関東学院大学 教育学部 こども発達学科 教授",
+        advisorName: "齊藤 由美子 氏"
+      },
+      {
+        num: "第5分科会",
+        name: "自立活動",
+        theme: "発達をどのように支援するか",
+        teian: "千葉",
+        tanto: "山梨",
+        advisorAffil: "文教大学 教育学部 発達教育課程特別支援教育専修 准教授",
+        advisorName: "北川 貴章 氏"
+      },
+      {
+        num: "第6分科会",
+        name: "健康教育",
+        theme: "生涯にわたる健康で安全な生活",
+        teian: "東京",
+        tanto: "栃木",
+        advisorAffil: "筑波大学・上野学園短期大学 非常勤講師",
+        advisorName: "下山 直人 氏"
+      },
+      {
+        num: "第7分科会",
+        name: "情報教育・支援機器の活用",
+        theme: "支援機器・ICT等を活用した授業",
+        teian: "神奈川",
+        tanto: "埼玉",
+        advisorAffil: "独立行政法人国立特別支援教育総合研究所 上席総括研究員",
+        advisorName: "吉川 知夫 氏"
+      },
+      {
+        num: "第8分科会",
+        name: "生活指導・寄宿舎教育",
+        theme: "自立と社会参加に向けた指導の充実",
+        teian: "群馬",
+        tanto: "栃木",
+        advisorAffil: "合同会社特別支援教育サポート研究所 所長・特別支援教育スーパーバイザー",
+        advisorName: "田村 康二朗 氏"
+      },
+      {
+        num: "第9分科会",
+        name: "キャリア教育及び進路指導",
+        theme: "一人一人の発達をつなぐ視点",
+        teian: "東京",
+        tanto: "茨城",
+        advisorAffil: "独立行政法人国立特別支援教育総合研究所 総括研究員",
+        advisorName: "小澤 至賢 氏"
+      },
+      {
+        num: "第10分科会",
+        name: "地域との連携",
+        theme: "コミュニティスクール・インクルーシブ教育の推進",
+        teian: "千葉",
+        tanto: "新潟",
+        advisorAffil: "横浜国立大学 教育学部 特別支援教育講座 教授",
+        advisorName: "徳永 亜希雄 氏"
+      }
+    ];
+
+    let currentPref = "ALL";
+
+    function renderBunkakai() {
+      const cardContainer = document.getElementById("bunkakaiCardContainer");
+      const tableBody = document.getElementById("bunkakaiTableBody");
+      const filtered = bunkakaiData.filter(item => {
+        if (currentPref === "ALL") return true;
+        return item.teian === currentPref || item.tanto === currentPref;
+      });
+
+      cardContainer.innerHTML = filtered.map(item => `
+        <article class="bunkakai-card">
+          <div class="bk-top">
+            <span class="bk-num">${item.num}</span>
+            <div class="bk-prefs">
+              <span class="tag-teian">提案1：${item.teian}</span>
+              <span class="tag-tanto">提案2：${item.tanto}</span>
+            </div>
+          </div>
+          <h3 class="bk-title">${item.name}</h3>
+          <p class="bk-theme">${item.theme}</p>
+          <div style="margin-top:0.75rem;padding:0.55rem 0.75rem;background:var(--sky-50);border:1px solid var(--sky-200);border-radius:10px;">
+            <div style="font-size:0.75rem;font-weight:700;color:var(--sky-700);">🎓 助言者</div>
+            <div style="font-size:0.8rem;color:var(--text-sub);margin-top:0.1rem;">${item.advisorAffil}</div>
+            <div style="font-size:0.95rem;font-weight:900;color:var(--sky-900);">${item.advisorName}</div>
+          </div>
+        </article>
+      `).join("");
+
+      tableBody.innerHTML = filtered.map(item => `
+        <tr>
+          <td><span class="time-badge">${item.num}</span></td>
+          <td><strong>${item.name}</strong></td>
+          <td>${item.theme}</td>
+          <td>
+            <span class="tag-teian">${item.teian}</span>
+            <span class="tag-tanto">${item.tanto}</span>
+          </td>
+          <td>
+            <div style="font-size:0.78rem;color:var(--text-sub);">${item.advisorAffil}</div>
+            <strong>${item.advisorName}</strong>
+          </td>
+        </tr>
+      `).join("");
+    }
+
+    function filterPref(pref, btn) {
+      currentPref = pref;
+      document.querySelectorAll(".pref-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderBunkakai();
+    }
+
+    function setBunkakaiView(mode) {
+      const cardEl = document.getElementById("bunkakaiCardContainer");
+      const tableEl = document.getElementById("bunkakaiTableContainer");
+      const btnCard = document.getElementById("btnCardView");
+      const btnTable = document.getElementById("btnTableView");
+      if (mode === "card") {
+        cardEl.style.display = "grid";
+        tableEl.style.display = "none";
+        btnCard.classList.add("active");
+        btnTable.classList.remove("active");
+      } else {
+        cardEl.style.display = "none";
+        tableEl.style.display = "block";
+        btnCard.classList.remove("active");
+        btnTable.classList.add("active");
+      }
+    }
+
+    // Hero Slideshow
+    let currentSlide = 0;
+    const slides = document.querySelectorAll(".hero-slide");
+    const slideBtns = document.querySelectorAll(".slide-btn");
+
+    function showSlide(index) {
+      currentSlide = index;
+      slides.forEach((s, i) => s.classList.toggle("active", i === index));
+      slideBtns.forEach((b, i) => b.classList.toggle("active", i === index));
+    }
+
+    function selectSlide(index, btn) {
+      showSlide(index);
+    }
+
+    setInterval(() => {
+      if (!document.body.classList.contains("no-bg-photos") && !document.body.classList.contains("high-contrast")) {
+        showSlide((currentSlide + 1) % slides.length);
+      }
+    }, 6500);
+
+    // Countdown to July 30, 2027 09:30 JST
+    function updateCountdown() {
+      const target = new Date("2027-07-30T09:30:00+09:00").getTime();
+      const now = Date.now();
+      const diff = target - now;
+      if (diff <= 0) {
+        document.getElementById("cdDays").textContent = "0";
+        document.getElementById("cdHours").textContent = "0";
+        document.getElementById("cdMins").textContent = "0";
+        return;
+      }
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      document.getElementById("cdDays").textContent = days;
+      document.getElementById("cdHours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("cdMins").textContent = String(mins).padStart(2, "0");
+    }
+
+    // Accessibility Controls
+    function setFontSize(size, btn) {
+      document.documentElement.setAttribute("data-font-size", size);
+      document.querySelectorAll('[data-size]').forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    function toggleContrast() {
+      const btn = document.getElementById("contrastToggle");
+      document.body.classList.toggle("high-contrast");
+      btn.classList.toggle("active");
+    }
+
+    function toggleBgPhotos() {
+      const btn = document.getElementById("bgPhotoToggle");
+      document.body.classList.toggle("no-bg-photos");
+      const isOff = document.body.classList.contains("no-bg-photos");
+      btn.textContent = isOff ? "背景写真：OFF" : "背景写真：ON";
+      btn.classList.toggle("active", !isOff);
+    }
+
+    // Copy Email
+    function copyMail() {
+      const mail = document.getElementById("mailAddrText").textContent.trim();
+      const btn = document.getElementById("copyMailBtn");
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(mail).then(() => {
+          btn.textContent = "✅ コピーしました！";
+          setTimeout(() => { btn.textContent = "📋 メールアドレスをコピー"; }, 2200);
+        });
+      } else {
+        const ta = document.createElement("textarea");
+        ta.value = mail;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        btn.textContent = "✅ コピーしました！";
+        setTimeout(() => { btn.textContent = "📋 メールアドレスをコピー"; }, 2200);
+      }
+    }
+
+    // Initialize
+    renderBunkakai();
+    updateCountdown();
+    setInterval(updateCountdown, 30000);
+  </script>
+</body>
+</html>
